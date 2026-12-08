@@ -1,1 +1,3 @@
 # 2026-Fox-Dog-aging
+
+This repository contains the analysis code used in the Fox and Riddle 2026 RDW and dog aging manuscript. Each R markdown file contains code and comments on the exploratory analysis process. To re-run the analysis, you will need to obtain the Dog Aging Project and Golden Retriever Lifetime Study data files read by the R markdown notebooks. Access to the Dog Aging Project data is managed by the Dog Aging Project and can be requested at https://dogagingproject.org/data-access. Access to the Golden Retriever Lifetime Study data is managed by the Morris Animal Foundation and can be requested at https://www.morrisanimalfoundation.org/bette-m-morris-data-commons-biorepository.
